@@ -4,7 +4,8 @@
    Per-Card Role Filters · L1 vs L2 Dual Tracking · Haute-Couture Palette
 ══════════════════════════════════════════════════════════════════ */
 
-function initDashboardApp() {
+
+function initDashboardApp() {   
   /* ── Bootstrap Icons & Global Chart Defaults ── */
   lucide.createIcons();
   Chart.defaults.font.family = "'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif";
